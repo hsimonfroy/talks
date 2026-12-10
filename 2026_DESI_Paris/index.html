@@ -43,6 +43,19 @@
 .reveal table th, .reveal table td { padding: 5px 14px; border-bottom: 1px solid #bbb; text-align: center; }
 .reveal table th { font-weight: 600; border-bottom: 2px solid #444; }
 .note { font-size: 22px; color: #555; }
+.canvas960 { position: absolute; left: 160px; top: 0; width: 960px; height: 720px; }
+.canvas960 .abs, .canvas960 > img { position: absolute; }
+.nd { position: absolute; }
+.nd-shape { position: absolute; inset: 0; border: 6px solid #000; box-sizing: border-box; }
+.nd-tex { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 52px; }
+.steps { display: flex; justify-content: center; align-items: flex-end; gap: 0; margin-top: 4px; }
+.step { width: 210px; text-align: center; }
+.step img { height: 215px; width: auto; display: block; margin: 0 auto; }
+.step .lab { font-size: 20px; font-weight: 600; height: 34px; }
+.step-arrow { font-size: 40px; color: #888; width: 38px; text-align: center; padding-bottom: 88px; }
+.fig-label { text-align: center; font-size: 24px; font-weight: 600; margin-bottom: 2px; }
+.reveal .r-stack img { display: block; }
+.reveal table.tight td, .reveal table.tight th { padding: 2px 12px; }
 .box { border: 2px solid var(--purple); border-radius: 12px; padding: 8px 16px; }
 </style>
 </head>
@@ -61,8 +74,186 @@
   <div class="logo-bar">
     <img src="img/University_of_California,_Berkeley_logo.svg" alt="UC Berkeley" style="height:62px">
     <img src="img/Lawrence_Berkeley_National_Laboratory_logo.svg" alt="Berkeley Lab" style="height:70px">
-    <img src="img/logo_DESI.png" alt="DESI" style="height:90px">
+    <img src="img/logo_DESI.png" alt="DESI" style="height:100px;max-height:100px">
   </div>
+</section>
+
+<!-- 2-3. FLI recall -->
+<section>
+<h2 style="margin-top:14px">Cosmological inference</h2>
+<div class="canvas960"><div class="fragment" data-fragment-index="0"><img src="img/model_init2.gif" style="position:absolute;left:0px;top:200.7px;width:262.9px;height:248.6px;"><div style="position:absolute;left:0;top:0;width:960px;height:720px;pointer-events:none"><svg width="960" height="720" viewBox="0 0 960 720" style="overflow:visible"><line x1="97.0" y1="485.0" x2="97.0" y2="404.0" stroke="#000" stroke-width="8"/><polygon points="97.0,376.0 112.0,406.0 82.0,406.0" fill="#000"/></svg></div><div class="nd" style="left:45.6px;top:275.0px;width:100px;height:100px"><div class="nd-shape" style="border-radius:50%;background:#fff;"></div><div class="nd-tex">\(\delta_L\)</div></div></div><div class="fragment" data-fragment-index="1"><img src="img/model_obs2.gif" style="position:absolute;left:256px;top:407.7px;width:255.9px;height:244.8px;"><div style="position:absolute;left:0;top:0;width:960px;height:720px;pointer-events:none"><svg width="960" height="720" viewBox="0 0 960 720" style="overflow:visible"><line x1="124.5" y1="350.8" x2="267.7" y2="472.4" stroke="#000" stroke-width="8"/><polygon points="289.0,490.5 256.4,482.5 275.8,459.6" fill="#000"/><line x1="120.6" y1="532.8" x2="244.0" y2="533.2" stroke="#000" stroke-width="8"/><polygon points="272.0,533.3 242.0,548.2 242.0,518.2" fill="#000"/></svg></div><div class="nd" style="left:271.1px;top:479.8px;width:100px;height:100px"><div class="nd-shape" style="border-radius:50%;background:#fff;"></div><div class="nd-tex">\(\delta_g\)</div></div><img src="img/logo_DESI_extended_flip.png" style="position:absolute;left:541.8px;top:559.4px;width:416.7px;height:150px;"><div style="position:absolute;left:0;top:0;width:960px;height:720px;pointer-events:none"><svg width="960" height="720" viewBox="0 0 960 720" style="overflow:visible"><path d="M506.6 452.5 A1230.8 1230.8 0 0 1 826.6 575.7" fill="none" stroke="#45b3ff" stroke-width="1.5"/><path d="M421.5 646.8 A1139 1139 0 0 1 821.2 592" fill="none" stroke="#45b3ff" stroke-width="1.5"/></svg></div></div><div class="nd" style="left:45.0px;top:481.5px;width:100px;height:100px"><div class="nd-shape" style="border-radius:50%;background:#fff;"></div><div class="nd-tex">\(\Omega\)</div></div><div class="fragment" data-fragment-index="2"><img src="img/DESI_power_spectrum_DR1.png" style="position:absolute;left:270.3px;top:220.7px;width:240.9px;height:204.4px;"><div style="position:absolute;left:0;top:0;width:960px;height:720px;pointer-events:none"><svg width="960" height="720" viewBox="0 0 960 720" style="overflow:visible"><line x1="321.0" y1="485.0" x2="321.0" y2="404.0" stroke="#000" stroke-width="8"/><polygon points="321.0,376.0 336.0,406.0 306.0,406.0" fill="#000"/></svg></div><div class="nd" style="left:270.3px;top:276.4px;width:102.6px;height:102.6px"><div class="nd-shape" style="border-radius:0;background:#fff;transform:rotate(45deg) scale(0.72);"></div><div class="nd-tex">\(P\)</div></div></div><div class="fragment" data-fragment-index="3"><div style="position:absolute;left:0;top:0;width:960px;height:720px;pointer-events:none"><svg width="960" height="720" viewBox="0 0 960 720" style="overflow:visible"><path d="M384 285.4 A347.4 347.4 0 0 1 599.5 183.9" fill="none" stroke="rgb(153,0,255)" stroke-width="12" stroke-dasharray="24 30" stroke-linecap="round"/><polygon points="611.1,164.9 647.4,182.2 611.8,200.9" fill="rgb(153,0,255)"/></svg></div><div class="abs purple" style="left:422.9px;top:224.8px;width:228px;text-align:center;font-size:30px">inference</div><div style="position:absolute;background:#fff;border-radius:20px;filter:drop-shadow(rgba(0,0,0,0.5) 0px 0px 5px);left:647.5px;top:123.2px;width:310.6px;height:252.2px"></div><img src="img/desi2024_vi.png" style="position:absolute;left:660px;top:145px;width:273.8px;height:222.9px;"><div class="abs" style="left:826.7px;top:313px;font-size:18px">DESI+2024</div><div style="position:absolute;left:0;top:0;width:960px;height:720px;pointer-events:none"><svg width="960" height="720" viewBox="0 0 960 720" style="overflow:visible"><line x1="843.8" y1="146.2" x2="788.0" y2="146.2" stroke="#000" stroke-width="8"/><polygon points="760.0,146.2 790.0,131.2 790.0,161.2" fill="#000"/></svg></div><div class="nd" style="left:658.8px;top:96.2px;width:100px;height:100px"><div class="nd-shape" style="border-radius:50%;background:#fff;"></div><div class="nd-tex">\(\Omega\)</div></div><div class="nd" style="left:839.5px;top:96.2px;width:100px;height:100px"><div class="nd-shape" style="border-radius:50%;background:rgb(204,204,204);"></div><div class="nd-tex">\(P\)</div></div></div><div class="abs" style="left:0;top:612px;width:420px;font-size:21px">\(\Omega := \{ \Omega_m, \Omega_\Lambda, H_0, \sigma_8, f_\mathrm{NL},\dots\}\)</div></div>
+</section>
+<section>
+<h2 style="margin-top:14px">Cosmological inference</h2>
+<div class="canvas960"><img src="img/model_init2.gif" style="position:absolute;left:0px;top:200.7px;width:262.9px;height:248.6px;"><div style="position:absolute;left:0;top:0;width:960px;height:720px;pointer-events:none"><svg width="960" height="720" viewBox="0 0 960 720" style="overflow:visible"><line x1="97.0" y1="485.0" x2="97.0" y2="404.0" stroke="#000" stroke-width="8"/><polygon points="97.0,376.0 112.0,406.0 82.0,406.0" fill="#000"/></svg></div><div class="nd" style="left:45.6px;top:275.0px;width:100px;height:100px"><div class="nd-shape" style="border-radius:50%;background:#fff;"></div><div class="nd-tex">\(\delta_L\)</div></div><img src="img/model_obs2.gif" style="position:absolute;left:256px;top:407.7px;width:255.9px;height:244.8px;"><div style="position:absolute;left:0;top:0;width:960px;height:720px;pointer-events:none"><svg width="960" height="720" viewBox="0 0 960 720" style="overflow:visible"><line x1="124.5" y1="350.8" x2="267.7" y2="472.4" stroke="#000" stroke-width="8"/><polygon points="289.0,490.5 256.4,482.5 275.8,459.6" fill="#000"/><line x1="120.6" y1="532.8" x2="244.0" y2="533.2" stroke="#000" stroke-width="8"/><polygon points="272.0,533.3 242.0,548.2 242.0,518.2" fill="#000"/></svg></div><div class="nd" style="left:271.1px;top:479.8px;width:100px;height:100px"><div class="nd-shape" style="border-radius:50%;background:#fff;"></div><div class="nd-tex">\(\delta_g\)</div></div><img src="img/logo_DESI_extended_flip.png" style="position:absolute;left:541.8px;top:559.4px;width:416.7px;height:150px;"><div style="position:absolute;left:0;top:0;width:960px;height:720px;pointer-events:none"><svg width="960" height="720" viewBox="0 0 960 720" style="overflow:visible"><path d="M506.6 452.5 A1230.8 1230.8 0 0 1 826.6 575.7" fill="none" stroke="#45b3ff" stroke-width="1.5"/><path d="M421.5 646.8 A1139 1139 0 0 1 821.2 592" fill="none" stroke="#45b3ff" stroke-width="1.5"/></svg></div><div class="nd" style="left:45.0px;top:481.5px;width:100px;height:100px"><div class="nd-shape" style="border-radius:50%;background:#fff;"></div><div class="nd-tex">\(\Omega\)</div></div><div style="position:absolute;left:0;top:0;width:960px;height:720px;pointer-events:none"><svg width="960" height="720" viewBox="0 0 960 720" style="overflow:visible"><path d="M376.1 395.0 A343.2 343.2 0 0 1 587.5 289.0" fill="none" stroke="rgb(153,0,255)" stroke-width="12" stroke-dasharray="24 30" stroke-linecap="round"/><polygon points="599.1,270.2 635.4,286.2 600.1,305.7" fill="rgb(153,0,255)"/></svg></div><div class="abs purple" style="left:404.7px;top:343.1px;width:228px;text-align:center;font-size:30px">inference</div><div style="position:absolute;background:#fff;border-radius:20px;filter:drop-shadow(rgba(0,0,0,0.5) 0px 0px 5px);left:647.5px;top:97px;width:310.6px;height:387.4px"></div><img src="img/lpt_64_fnl_triangle3.png" style="position:absolute;left:653.1px;top:102px;width:224.2px;height:197.2px;"><img src="img/model_init2.gif" style="position:absolute;left:674.8px;top:300.1px;width:192.1px;height:184.3px;"><div style="position:absolute;left:0;top:0;width:960px;height:720px;pointer-events:none"><svg width="960" height="720" viewBox="0 0 960 720" style="overflow:visible"><line x1="708.5" y1="200.7" x2="708.5" y2="268.0" stroke="#000" stroke-width="8"/><polygon points="708.5,296.0 693.5,266.0 723.5,266.0" fill="#000"/><line x1="880.4" y1="294.7" x2="795.6" y2="345.4" stroke="#000" stroke-width="8"/><polygon points="771.6,359.8 789.6,331.5 805.0,357.3" fill="#000"/><line x1="853.8" y1="261.2" x2="799.6" y2="230.1" stroke="#000" stroke-width="8"/><polygon points="775.3,216.2 808.8,218.1 793.9,244.1" fill="#000"/></svg></div><div class="nd" style="left:658.8px;top:345.0px;width:100px;height:100px"><div class="nd-shape" style="border-radius:50%;background:#fff;"></div><div class="nd-tex">\(\delta_L\)</div></div><div class="nd" style="left:839.5px;top:236.2px;width:100px;height:100px"><div class="nd-shape" style="border-radius:50%;background:rgb(204,204,204);"></div><div class="nd-tex">\(\delta_g\)</div></div><div class="nd" style="left:658.8px;top:136.2px;width:100px;height:100px"><div class="nd-shape" style="border-radius:50%;background:#fff;"></div><div class="nd-tex">\(\Omega\)</div></div><div class="abs" style="left:0;top:612px;width:420px;font-size:21px">\(\Omega := \{ \Omega_m, \Omega_\Lambda, H_0, \sigma_8, f_\mathrm{NL},\dots\}\)</div></div>
+</section>
+
+<!-- 4. Field-level model -->
+<section>
+  <h2 style="margin-top:14px">Field-level model of PNG</h2>
+  <div class="steps">
+    <div class="step"><div class="lab">Initial conditions</div><img src="img/mock_step_1_init.png"></div>
+    <div class="step-arrow fragment" data-fragment-index="1">&rarr;</div>
+    <div class="step fragment" data-fragment-index="1"><div class="lab">EFT weights</div><img src="img/mock_step_2_weights.png"></div>
+    <div class="step-arrow fragment" data-fragment-index="2">&rarr;</div>
+    <div class="step fragment" data-fragment-index="2"><div class="lab">2LPT + RSD</div><img src="img/mock_step_3_gxy.png"></div>
+    <div class="step-arrow fragment" data-fragment-index="3">&rarr;</div>
+    <div class="step fragment" data-fragment-index="3"><div class="lab">Footprint</div><img src="img/mock_step_4_mean_counts.png"></div>
+    <div class="step-arrow fragment" data-fragment-index="4">&rarr;</div>
+    <div class="step fragment" data-fragment-index="4"><div class="lab">Noise</div><img src="img/mock_step_5_counts.png"></div>
+  </div>
+  <div class="row" style="align-items:flex-start;gap:40px;margin-top:14px">
+    <div class="col" style="width:560px;gap:4px">
+      <div style="font-size:26px">$\phi = \phi_L + {\color{purple}f_\mathrm{NL}}\,\phi_L^2$</div>
+      <div class="fragment" data-fragment-index="1">
+        <div style="font-size:26px">$w_g = 1 + \sum_{\mathbb O} {\color{purple}b^L_{\mathbb O}}\, [\mathbb O_L]$</div>
+        <table style="font-size:19px;margin:4px 0 0 0" class="tight">
+          <tr><th>order</th><th>operators $\mathbb O$</th></tr>
+          <tr><td>1</td><td>$\delta,\ \phi$</td></tr>
+          <tr><td>2</td><td>$\delta^2,\ s^2,\ \phi\delta$</td></tr>
+          <tr><td>3</td><td>$\delta^3,\ \delta s^2,\ s^3,\ \phi\delta^2,\ \phi s^2$</td></tr>
+          <tr><td>derivative</td><td>$\nabla^2\delta,\ \nabla_\parallel^2\delta$</td></tr>
+        </table>
+      </div>
+    </div>
+    <div class="col" style="width:600px">
+      <div class="fragment" data-fragment-index="4" style="font-size:22px">$N \sim \mathcal N\big(\bar n W (1+\delta_g),\ \bar n W ({\color{purple}s_\varepsilon} + {\color{purple}s_{\varepsilon\delta}}\,\delta_g + {\color{purple}s_{k^2\varepsilon}}\,k^2)\big)$</div>
+      <div class="note" style="margin-top:10px">DR2 LRG NGC mock, $k_\mathrm{max} = 0.1\,h/\mathrm{Mpc}$</div>
+      <div class="box fragment" data-fragment-index="5" style="font-size:23px;margin-top:8px">Fast and differentiable mock generator:<br>$\approx 20$ mocks/s on one GPU node</div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. PNG-UNIT -->
+<section>
+  <h2 style="margin-top:14px">Previous results: PNG-UNIT boxes</h2>
+  <div class="row" style="gap:0;margin-top:6px">
+    <div class="fig-label" style="width:480px">LRG</div><div class="fig-label" style="width:480px">QSO</div>
+  </div>
+  <div class="row"><img src="img/pngunit_pair.png" style="width:960px"></div>
+  <ul style="margin-top:8px;font-size:24px">
+    <li>FLI vs $P_\ell$, $(3\,\mathrm{Gpc}/h)^3$ boxes, $f_\mathrm{NL} \in \{-20, 0, 20\}$</li>
+    <li>Gain on $\sigma(f_\mathrm{NL})$, $1 - \sigma/\sigma_\mathrm{ref}$, depends on $f_\mathrm{NL}$: up to $45\%$</li>
+    <li>At $f_\mathrm{NL} = 0$: $8\%$ with true $P_\ell$ covariance, $13$ to $16\%$ with fitted covariance</li>
+  </ul>
+</section>
+
+<!-- 6. Abacus box -->
+<section>
+  <h2 style="margin-top:14px">AbacusSummit $(2\,\mathrm{Gpc}/h)^3$ box</h2>
+  <div class="row" style="gap:60px;align-items:flex-start">
+    <div>
+      <div class="r-stack fig-label">
+        <span class="fragment fade-out" data-fragment-index="0">LRG, $k_\mathrm{max} = 0.08\,h/\mathrm{Mpc}$</span>
+        <span class="fragment fade-in" data-fragment-index="0">LRG, $k_\mathrm{max} = 0.10\,h/\mathrm{Mpc}$</span>
+      </div>
+      <div class="r-stack">
+        <img class="fragment fade-out" data-fragment-index="0" src="img/spectra_box_lrg_n50_fine.png" style="width:395px">
+        <img class="fragment fade-in" data-fragment-index="0" src="img/spectra_box_lrg_n64_fine.png" style="width:395px">
+      </div>
+    </div>
+    <div>
+      <div class="fig-label">QSO, $k_\mathrm{max} = 0.08\,h/\mathrm{Mpc}$</div>
+      <img src="img/spectra_box_qso_n50_fine.png" style="width:395px;display:block">
+    </div>
+  </div>
+  <table style="margin-top:6px;font-size:22px">
+    <tr><th>$k_\mathrm{max} = 0.08$</th><th>$+B_\ell$ over $P_\ell$ 1-loop</th><th>$+B_\ell$ over $P_\ell$</th><th>FLI over $P_\ell + B_\ell$</th></tr>
+    <tr><td>LRG</td><td>$3\%$</td><td>$-7\%$</td><td>$8\%$</td></tr>
+    <tr><td>QSO</td><td>$5\%$</td><td>$2\%$</td><td>$27\%$</td></tr>
+  </table>
+  <div class="note" style="text-align:center;margin-top:4px">Gain on $\sigma(f_\mathrm{NL})$; $P_\ell$ and $B_\ell$ at tree level unless 1-loop</div>
+</section>
+
+<!-- 7. Cut-sky mocks -->
+<section>
+  <h2 style="margin-top:14px">Cut-sky mocks: DR2 NGC LRG and QSO</h2>
+  <div class="row" style="align-items:center;gap:30px">
+    <img src="img/abacushuge_faces_slabs.png" style="width:700px">
+    <ul style="width:470px;font-size:25px">
+      <li>2 AbacusHuge boxes $(7.5\,\mathrm{Gpc}/h)^3$</li>
+      <li>Light cone redone from 6 observers, one per face: 12 mocks</li>
+      <li>HOD for LRG and QSO</li>
+    </ul>
+  </div>
+  <div class="row" style="margin-top:8px"><img src="img/bias_z.png" style="width:640px"></div>
+</section>
+
+<!-- 8. Stochasticity -->
+<section>
+  <h2 style="margin-top:14px">Galaxy stochasticity at low density</h2>
+  <table style="font-size:23px">
+    <tr><th>$\bar n$ $[(h/\mathrm{Mpc})^3]$</th><th>PNG-UNIT box</th><th>Abacus box</th><th>DR2 NGC (mean)</th></tr>
+    <tr><td>LRG</td><td>$6.9\times 10^{-4}$</td><td>$8.4\times 10^{-4}$</td><td>$2.5\times 10^{-4}$</td></tr>
+    <tr><td>QSO</td><td>$8.7\times 10^{-4}$</td><td>$1.7\times 10^{-4}$</td><td>$1.6\times 10^{-5}$</td></tr>
+  </table>
+  <div class="row" style="margin-top:10px;gap:30px">
+    <img src="img/noise_pdf.png" style="width:640px">
+    <ul style="width:520px;font-size:24px">
+      <li>FLI models the noise of each voxel</li>
+      <li>High density: Gaussian (CLT)</li>
+      <li>Low density: non-Gaussian counts</li>
+    </ul>
+  </div>
+  <div class="box" style="margin:10px auto 0 auto;width:1060px;font-size:23px">
+    Field-level likelihood with footprint $W$, $s_{\varepsilon\delta}$ and $s_{k^2\varepsilon}$ together:
+    $\ \mathrm{Cov} = D^{1/2} C D^{1/2}$, with $D = 1 + s_{\varepsilon\delta}\,\delta_g$ diagonal in configuration space, $C = s_\varepsilon + s_{k^2\varepsilon} k^2$ diagonal in Fourier space
+  </div>
+  <div class="note" style="text-align:center;margin-top:8px">LRG: handled by the new likelihood. QSO: not yet.</div>
+</section>
+
+<!-- 9. Mock validation -->
+<section>
+  <h2 style="margin-top:14px">FLI mocks reproduce Abacus summary statistics</h2>
+  <div class="row"><img src="img/lrg_12mocks_cov_validation.png" style="width:1220px"></div>
+  <ul style="margin-top:16px;font-size:26px">
+    <li>10&thinsp;000 FLI mocks vs the 12 Abacus LRG cut-sky mocks: $P_0$, $P_2$, $B_0$</li>
+    <li>Give the covariance of the $P_\ell + B_0$ fits</li>
+  </ul>
+</section>
+
+<!-- 10. Cut-sky results -->
+<section>
+  <h2 style="margin-top:14px">Cut-sky LRG results (preliminary)</h2>
+  <div class="row" style="align-items:center;gap:20px">
+    <img src="img/pres_lrg12_triangle.png" style="width:560px">
+    <div class="col" style="width:690px">
+      <img src="img/pres_lrg12_calibration.png" style="width:690px">
+      <ul style="font-size:24px">
+        <li>$z$-scores and coverage over the 12 mocks</li>
+        <li>FLI constrains $b_1$ much better</li>
+        <li>$\sigma(f_\mathrm{NL})$: work in progress</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 11. LOO-PIT -->
+<section>
+  <h2 style="margin-top:14px">Detecting unmodelled systematics: LOO-PIT</h2>
+  <div class="row" style="align-items:center;gap:20px">
+    <img src="img/loo_pit_l1000_faint_diag_v2.png" style="width:760px">
+    <img src="img/loo_pit_l1000_faint_getdist.png" style="width:400px">
+  </div>
+  <ul style="margin-top:10px;font-size:24px">
+    <li>Hidden selection residual, invisible in the counts, shifts $f_\mathrm{NL} b_\phi$ by $4.8\sigma$</li>
+    <li>Leave-one-out probability integral transform per voxel: flags the region, no false positive</li>
+  </ul>
+  <div class="note" style="text-align:right">with Ethan Smith and Marco Bonici</div>
+</section>
+
+<!-- 12. fNL gradient -->
+<section>
+  <h2 style="margin-top:14px">Where does $f_\mathrm{NL}$ come from?</h2>
+  <div class="row" style="align-items:center;gap:16px">
+    <img src="img/syst_obs_dg.png" style="width:400px">
+    <img class="fragment" data-fragment-index="1" src="img/syst_grad_fnl.png" style="width:400px">
+    <img class="fragment" data-fragment-index="0" src="img/fig_cutsky_syst_post.png" style="width:380px">
+  </div>
+  <ul style="margin-top:12px;font-size:24px">
+    <li>Inject a small localized underdensity (e.g. unmodelled dust cloud): $f_\mathrm{NL}$ biased</li>
+    <li class="fragment" data-fragment-index="1">Differentiable model: map $\langle \nabla_{f_\mathrm{NL}} \log \mathrm p \rangle$ on the sky, points at the systematic</li>
+  </ul>
 </section>
 
 </div>
