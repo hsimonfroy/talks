@@ -102,11 +102,11 @@
     <div class="step-arrow fragment" data-fragment-index="4">&rarr;</div>
     <div class="step fragment" data-fragment-index="4"><div class="lab">Noise</div><img src="img/mock_step_5_counts.png"></div>
   </div>
-  <div class="row" style="align-items:flex-start;gap:40px;margin-top:14px">
-    <div class="col" style="width:560px;gap:4px">
-      <div style="font-size:26px">$\phi = \phi_L + {\color{purple}f_\mathrm{NL}}\,\phi_L^2$</div>
+  <div class="row" style="align-items:flex-start;gap:30px;margin-top:14px">
+    <div class="col" style="width:640px;gap:4px">
       <div class="fragment" data-fragment-index="2">
-        <div style="font-size:26px">$w_g = 1 + \sum_{\mathbb O} {\color{purple}b^L_{\mathbb O}}\, [\mathbb O_L]$</div>
+        <div style="font-size:24px;white-space:nowrap">$w_g = 1 + \sum_{\mathbb O} {\color{purple}b^L_{\mathbb O}}\, [\mathbb O_L] \supset {\color{purple}f_\mathrm{NL} b_\phi}\,\phi + {\color{purple}f_\mathrm{NL}(2+b_{\phi\delta})}\,\phi\delta$</div>
+        <div class="note" style="margin:2px 0 4px 0">Gaussian initial conditions: the $2 f_\mathrm{NL}$ absorbs the primordial $f_\mathrm{NL}\phi^2$</div>
         <table style="font-size:19px;margin:4px 0 0 0" class="tight">
           <tr><th>order</th><th>operators $\mathbb O$</th></tr>
           <tr><td>1</td><td>$\delta,\ \phi$</td></tr>
@@ -116,8 +116,8 @@
         </table>
       </div>
     </div>
-    <div class="col" style="width:600px">
-      <div class="fragment" data-fragment-index="4" style="font-size:22px">$N \sim \mathcal N\big(\bar n W (1+\delta_g),\ \bar n W ({\color{purple}s_\varepsilon} + {\color{purple}s_{\varepsilon\delta}}\,\delta_g + {\color{purple}s_{k^2\varepsilon}}\,k^2)\big)$</div>
+    <div class="col" style="width:560px">
+      <div class="fragment" data-fragment-index="4" style="font-size:21px;white-space:nowrap">$N \sim \mathcal N\big(\bar n W (1+\delta_g),\ \bar n W ({\color{purple}s_\varepsilon} + {\color{purple}s_{\varepsilon\delta}}\,\delta_g + {\color{purple}s_{k^2\varepsilon}}\,k^2)\big)$</div>
       <div class="note" style="margin-top:10px">DR2 LRG NGC mock, $k_\mathrm{max} = 0.1\,h/\mathrm{Mpc}$</div>
       <div class="box fragment" data-fragment-index="5" style="font-size:23px;margin-top:8px">Fast and differentiable mock generator:<br>$\approx 20$ mocks/s on one GPU node</div>
     </div>
