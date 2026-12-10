@@ -212,6 +212,28 @@
   </ul>
 </section>
 
+<!-- 9b. IC reconstruction -->
+<section>
+  <h2 style="margin-top:14px">Cut-sky LRG: initial conditions reconstruction</h2>
+  <div class="row" style="align-items:flex-start;gap:24px">
+    <div class="col" style="width:430px;gap:6px">
+      <img src="img/ic_transfer.png" style="width:430px">
+      <img src="img/ic_coherence.png" style="width:420px">
+    </div>
+    <div class="col" style="width:790px;gap:4px">
+      <div class="r-stack">
+        <img src="img/ic_healpix_gif.gif" style="height:505px;width:auto;background:#fff">
+        <img class="fragment" data-fragment-index="0" src="img/ic_healpix_std_overlay.png" style="height:505px;width:auto;background:#fff">
+      </div>
+      <div class="note" style="text-align:center">$\delta_L$ on a shell at $z \approx 0.75$, footprint outlined; 12 mocks for the metrics</div>
+      <div class="r-stack" style="font-size:24px;text-align:center">
+        <div class="fragment fade-out" data-fragment-index="0">Posterior samples of the initial field</div>
+        <div class="fragment" data-fragment-index="0">Posterior std: constrained inside the footprint, prior-dominated outside</div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- 10. Cut-sky results -->
 <section>
   <h2 style="margin-top:14px">Cut-sky LRG results (preliminary)</h2>
@@ -245,15 +267,22 @@
 <!-- 12. fNL gradient -->
 <section>
   <h2 style="margin-top:14px">Where does $f_\mathrm{NL}$ come from?</h2>
-  <div class="row" style="align-items:center;gap:16px">
-    <img src="img/syst_obs_dg.png" style="width:400px">
-    <img class="fragment" data-fragment-index="1" src="img/syst_grad_fnl.png" style="width:400px">
-    <img class="fragment" data-fragment-index="0" src="img/fig_cutsky_syst_post.png" style="width:380px">
+  <div class="row" style="align-items:flex-start;gap:20px">
+    <div class="col" style="width:420px">
+      <div style="font-size:23px;height:96px">Inject an angular systematic: small localized underdensity, e.g. unmodelled gas cloud</div>
+      <img src="img/syst_obs_dg.png" style="width:420px">
+    </div>
+    <div class="col fragment" data-fragment-index="0" style="width:370px">
+      <div style="font-size:23px;height:96px">PNG inference highly sensitive to large-scale misspecifications</div>
+      <img src="img/fig_cutsky_syst_post.png" style="width:370px">
+    </div>
+    <div class="col fragment" data-fragment-index="1" style="width:440px">
+      <div style="font-size:23px;height:96px">Differentiable model: which regions favor a smaller or larger $f_\mathrm{NL}$?</div>
+      <img src="img/syst_grad_diff.png" style="width:440px">
+      <div style="font-size:20px;text-align:center">$\langle \nabla_{f_\mathrm{NL}} \log \mathrm p(\delta_g(\boldsymbol x)) \rangle$, minus reference</div>
+    </div>
   </div>
-  <ul style="margin-top:12px;font-size:24px">
-    <li>Inject a small localized underdensity (e.g. unmodelled dust cloud): $f_\mathrm{NL}$ biased</li>
-    <li class="fragment" data-fragment-index="1">Differentiable model: map $\langle \nabla_{f_\mathrm{NL}} \log \mathrm p \rangle$ on the sky, points at the systematic</li>
-  </ul>
+  <div class="note fragment" data-fragment-index="1" style="position:absolute;right:30px;bottom:20px">Simon+2026, in prep</div>
 </section>
 
 </div>
